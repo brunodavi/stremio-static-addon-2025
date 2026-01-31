@@ -1,0 +1,11 @@
+{
+  "metas": [
+    {
+      "id": "big_buck_bunny",
+      "type": "movie",
+      "name": "Big Buck Bunny",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg",
+      "description": "Filme Open Source."
+    }
+  ]
+}

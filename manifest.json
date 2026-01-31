@@ -1,0 +1,15 @@
+{
+  "id": "demo.static.addon",
+  "name": "Demo Addon Estático",
+  "version": "1.0.0",
+  "description": "Addon de demonstração local.",
+  "resources": ["catalog", "stream", "meta"],
+  "types": ["movie"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "demoCatalog",
+      "name": "Filmes Demo"
+    }
+  ]
+}
